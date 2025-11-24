@@ -1,0 +1,11 @@
+python-telegram-bot==20.7
+requests==2.31.0
+sqlite3==2.6.0
+python-dateutil==2.8.2
+urllib3==1.26.18
+certifi==2023.11.17
+charset-normalizer==3.3.2
+idna==3.6
+apscheduler==3.10.4
+pytz==2023.3.post1
+tzlocal==5.2
